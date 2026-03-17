@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        string filePath = "RectL.asm";
+        string filePath = args[0];
         List<string> machineCode = new List<string>();
         Parser parser = new Parser(filePath);
         while (parser.HasMoreLines())
