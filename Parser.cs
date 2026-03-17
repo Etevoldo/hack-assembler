@@ -57,6 +57,7 @@ partial class Parser
         }
         if (InstructionType() == InstructType.A_INSTRUCTION)
         {
+            // ignore the first '@' of the instruction
             return _instructions[_lineIndex].Substring(1);
         }
         if (InstructionType() == InstructType.L_INSTRUCTION)
