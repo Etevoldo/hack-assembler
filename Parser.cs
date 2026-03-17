@@ -99,7 +99,7 @@ partial class Parser
     public string Jump() => _cparts[2];
 
     //overly complex regex!
-    [GeneratedRegex(@"(?:(?'dest'[AMD]{0,3})=)?(?'comp'[AMD\-+10&\|]{0,3})(?:;(?'jmp'[A-Z]{0,3}))?")]
+    [GeneratedRegex(@"(?:(?'dest'[AMD]{0,3})=)?(?'comp'[AMD\-+!10&\|]{0,3})(?:;(?'jmp'[A-Z]{0,3}))?")]
     private static partial Regex MyRegex();
 }
 

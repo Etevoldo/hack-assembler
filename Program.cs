@@ -10,6 +10,7 @@ class Program
         while (parser.HasMoreLines())
         {
             parser.Advance();
+            /* debug stuff
             Console.Write(parser.CurrentInstruction() + " // ");
             if (parser.InstructionType() is not InstructType.C_INSTRUCTION)
             {
@@ -20,6 +21,7 @@ class Program
                 Console.Write(
                     $"Dest: {parser.Dest()}, Comp: {parser.Comp()}, JMP: {parser.Jump()}\n");
             }
+            */
 
             if (parser.InstructionType() is InstructType.A_INSTRUCTION)
             {
