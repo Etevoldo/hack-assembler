@@ -6,6 +6,7 @@ static class Assembler
     {
         SymbolTable table = FirstPass(filePath);
         SecondPass(filePath, table);
+        //TODO file writing function
     }
     private static SymbolTable FirstPass(string filePath)
     {
@@ -22,9 +23,10 @@ static class Assembler
         {
             if (parser.InstructionType() is InstructType.L_INSTRUCTION)
             {
-                table.AddEntry(parser.Symbol(), currentLine + 1);
+                table.AddEntry(parser.Symbol(), currentLine);
             }
             else currentLine++;
+            parser.Advance();
         }
 
         return table;
